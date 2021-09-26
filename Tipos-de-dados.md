@@ -217,4 +217,3 @@ print(type(cod_uf))
 print(cod_uf.get(22) + '  -  ' + joao.get('olhos'))
 
 print('xxxxxxxxxxxxxxxxxx')
-
