@@ -5,3 +5,6 @@ Integer
 
 
 Float
+
+
+Booleano
